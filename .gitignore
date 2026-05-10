@@ -1,0 +1,38 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Data / vector stores
+data/
+*.sqlite3
+*.db
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Model weights / finetuning artifacts
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.bin
+wandb/
